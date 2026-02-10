@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animals | PixxWithAsh</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --ink:#120b0d;
+  --wine:#5b1f2b;
+  --cream:#f6efe9;
+  --muted:#c8b8ae;
+}
+
+* { box-sizing:border-box; margin:0; padding:0; }
+
+body {
+  font-family:'Inter', sans-serif;
+  background:linear-gradient(180deg,var(--ink),var(--wine));
+  color:var(--cream);
+}
+
+header {
+  padding:4rem 2rem;
+  text-align:center;
+}
+
+header h1 {
+  font-family:'Playfair Display', serif;
+  font-size:3rem;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+}
+
+header a {
+  display:inline-block;
+  margin-top:1rem;
+  font-size:0.85rem;
+  color:var(--muted);
+  text-decoration:none;
+  letter-spacing:0.1em;
+}
+
+section {
+  max-width:1400px;
+  margin:auto;
+  padding:3rem 2rem 5rem;
+}
+
+.gallery {
+  columns:3 300px;
+  column-gap:1.5rem;
+}
+
+.gallery img {
+  width:100%;
+  margin-bottom:1.5rem;
+  border-radius:1rem;
+  break-inside:avoid;
+}
+
+@media (max-width:768px) {
+  .gallery { columns:1; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Animals</h1>
+  <a href="index.html">← Back to Archive</a>
+</header>
+
+<section>
+  <div class="gallery">
+    <img src="images/animals/cat1.jpg" alt="Cat 1" loading="lazy">
+    <img src="images/animals/dog1.jpg" alt="Dog 1" loading="lazy">
+    <img src="images/animals/dog2.jpg" alt="Dog 2" loading="lazy">
+    <img src="images/animals/dog3.jpg" alt="Dog 3" loading="lazy">
+    <img src="images/animals/dog4.jpg" alt="Dog 4" loading="lazy">
+    <img src="images/animals/dog5.jpg" alt="Dog 5" loading="lazy">
+    <img src="images/animals/dog6.jpg" alt="Dog 6" loading="lazy">
+    <img src="images/animals/dog7.jpg" alt="Dog 7" loading="lazy">
+    <img src="images/animals/dog8.jpg" alt="Dog 8" loading="lazy">
+    <img src="images/animals/dog9.jpg" alt="Dog 9" loading="lazy">
+    <img src="images/animals/dog10.jpg" alt="Dog 10" loading="lazy">
+    <img src="images/animals/dog11.jpg" alt="Dog 11" loading="lazy">
+    <img src="images/animals/dog12.jpg" alt="Dog 12" loading="lazy">
+    <img src="images/animals/dog13.jpg" alt="Dog 13" loading="lazy">
+    <img src="images/animals/dog14.jpg" alt="Dog 14" loading="lazy">
+    <img src="images/animals/dog15.jpg" alt="Dog 15" loading="lazy">
+    <img src="images/animals/dog16.jpg" alt="Dog 16" loading="lazy">
+    <img src="images/animals/dog17.jpg" alt="Dog 17" loading="lazy">
+  </div>
+</section>
+
+</body>
+</html>

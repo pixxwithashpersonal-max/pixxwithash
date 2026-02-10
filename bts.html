@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PixxWithAsh | Behind the Scenes</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ink:#120b0d;
+      --wine:#5b1f2b;
+      --burgundy:#7a2433;
+      --cream:#f6efe9;
+      --muted:#c8b8ae;
+    }
+
+    * { box-sizing:border-box; margin:0; padding:0; }
+
+    body {
+      font-family:'Inter', sans-serif;
+      background:linear-gradient(180deg,var(--ink),var(--wine));
+      color:var(--cream);
+      line-height:1.7;
+    }
+
+    header {
+      min-height:70vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:4rem 2rem;
+      background:
+        linear-gradient(rgba(18,11,13,0.7), rgba(18,11,13,0.9)),
+        url("images/bts/bts1.jpg");
+      background-size:cover;
+      background-position:center;
+    }
+
+    header h1 {
+      font-family:'Playfair Display', serif;
+      font-size:clamp(3rem,6vw,4rem);
+      letter-spacing:0.08em;
+      text-transform:uppercase;
+    }
+
+    section {
+      max-width:1200px;
+      margin:auto;
+      padding:4rem 2rem;
+    }
+
+    section h2 {
+      font-family:'Playfair Display', serif;
+      font-size:2.2rem;
+      margin-bottom:2.5rem;
+      letter-spacing:0.05em;
+    }
+
+    .gallery {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:1.5rem;
+    }
+
+    .gallery img {
+      width:100%;
+      display:block;
+      border-radius:1rem;
+      box-shadow:0 12px 30px rgba(0,0,0,0.45);
+      transition:transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform:scale(1.05);
+      box-shadow:0 16px 40px rgba(0,0,0,0.5);
+    }
+
+    footer {
+      text-align:center;
+      padding:2.5rem 1rem;
+      font-size:0.8rem;
+      color:var(--muted);
+      letter-spacing:0.05em;
+    }
+
+    @media (max-width:768px) {
+      header { min-height:50vh; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Behind the Scenes</h1>
+</header>
+
+<section>
+  <h2>Gallery</h2>
+  <div class="gallery">
+
+    <!-- BTS Images -->
+    <img src="images/bts/bts1.jpg" alt="BTS bts1">
+    <img src="images/bts/bts2.jpg" alt="BTS bts2">
+    <img src="images/bts/bts3.jpg" alt="BTS bts3">
+    <img src="images/bts/bts4.jpg" alt="BTS bts4">
+    <img src="images/bts/bts5.jpg" alt="BTS bts5">
+    <img src="images/bts/bts6.jpg" alt="BTS bts6">
+    <img src="images/bts/bts7.jpg" alt="BTS bts7">
+    <img src="images/bts/bts8.jpg" alt="BTS bts8">
+    <img src="images/bts/bts9.jpg" alt="BTS bts9">
+    <img src="images/bts/bts10.jpg" alt="BTS bts10">
+    <img src="images/bts/bts11.jpg" alt="BTS bts11">
+    <img src="images/bts/bts12.jpg" alt="BTS bts12">
+    <img src="images/bts/bts13.jpg" alt="BTS bts13">
+    <img src="images/bts/bts14.jpg" alt="BTS bts14">
+    <img src="images/bts/bts15.jpg" alt="BTS bts15">
+    <img src="images/bts/bts16.jpg" alt="BTS bts16">
+    <img src="images/bts/bts17.jpg" alt="BTS bts17">
+    <img src="images/bts/bts18.jpg" alt="BTS bts18">
+    <img src="images/bts/bts19.jpg" alt="BTS bts19">
+    <img src="images/bts/bts20.jpg" alt="BTS bts20">
+    <img src="images/bts/bts21.jpg" alt="BTS bts21">
+    <img src="images/bts/bts22.jpg" alt="BTS bts22">
+
+  </div>
+</section>
+
+<footer>
+  © 2026 PixxWithAsh • Fashion Photography Archive
+</footer>
+
+</body>
+</html>

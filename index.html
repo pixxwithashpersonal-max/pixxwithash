@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PixxWithAsh | Fashion Photography Archive</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HERO SLIDER -->
+  <header class="hero">
+    <div class="hero-slides"></div>
+    <div class="hero-content">
+      <h1>PixxWithAsh</h1>
+      <p>Fashion, form, and fleeting moments captured across runway, backstage, and editorial spaces.</p>
+    </div>
+    <div class="hero-dots"></div>
+  </header>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section">
+    <h2>About</h2>
+    <div class="about-wrapper">
+      <div class="about-image">
+        <img src="images/aboutme.jpg" alt="About PixxWithAsh">
+      </div>
+      <div class="about-text">
+        <p>I’m a multidisciplinary creative and traveling photographer with over eight years of experience capturing stories across art, culture, and production. Based in New York City and Connecticut, my work extends far beyond location — moving through film, television, music videos, and visual storytelling in all its forms.</p>
+        <p>I exist at the intersection of reality and imagination, drawing inspiration from the theatrical, the ethereal, and the unseen. My work is rooted in collaboration and intention, blending artistic vision with lived experience to create imagery that feels expansive, expressive, and alive.</p>
+        <p class="emphasis">My work moves freely — across locations, mediums, and expectations.</p>
+        <p>I don’t believe creativity is meant to live inside a single lane. While photography often asks you to specialize and stay still, I choose to exceed that fine line — exploring the full spectrum of visual storytelling. From the quiet beauty of a single pin or strand of hair to vast horizons where atmosphere meets cloud and sky, I’m drawn to what others might overlook.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARCHIVE SECTION -->
+  <section>
+    <h2>Archive</h2>
+    <div class="genres">
+      <a class="genre-card" href="editorial.html" style="background-image:url('images/editorial/ed1.jpg')"><span>Editorial</span></a>
+      <a class="genre-card" href="portrait.html" style="background-image:url('images/portrait/portrait1.jpg')"><span>Portrait</span></a>
+      <a class="genre-card" href="boudoir.html" style="background-image:url('images/boudoir/bd1.jpg')"><span>Boudoir</span></a>
+      <a class="genre-card" href="bts.html" style="background-image:url('images/bts/bts1.jpg')"><span>Behind the Scenes</span></a>
+      <a class="genre-card" href="lifestyle.html" style="background-image:url('images/lifestyle/life1.jpg')"><span>Lifestyle</span></a>
+      <a class="genre-card" href="animals.html" style="background-image:url('images/animals/cat1.jpg')"><span>Animals</span></a>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact">
+    <h2>Get in Touch</h2>
+    <p>Available for NYFW seasons, editorials, and select collaborations.</p>
+    <a href="mailto:contact@pixxwithash.com">Start a Conversation</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 PixxWithAsh • Fashion Photography Archive
+  </footer>
+
+  <!-- HERO SLIDER SCRIPT -->
+  <script>
+    const heroImages = [
+      'images/header/bd12.jpg','images/header/bd13.jpg','images/header/bd14.jpg',
+      'images/header/bts13.jpg','images/header/bts14.jpg','images/header/bts15.jpg',
+      'images/header/bts16.jpg','images/header/cat1.jpg','images/header/ed40.jpg',
+      'images/header/life36.jpg','images/header/life37.jpg','images/header/life38.jpg',
+      'images/header/life40.jpg','images/header/life50.jpg','images/header/merch1.jpg',
+      'images/header/merch17.jpeg','images/header/merch18.jpg','images/header/merch2.jpeg',
+      'images/header/merch3.jpg','images/header/merch4.jpg','images/header/merch5.jpeg',
+      'images/header/merch6.jpeg','images/header/merch7.jpg','images/header/merch8.jpeg',
+      'images/header/merch9.jpeg'
+    ];
+
+    const slidesContainer = document.querySelector('.hero-slides');
+    const dotsContainer = document.querySelector('.hero-dots');
+    let current = 0;
+    const interval = 5000;
+
+    // Preload images
+    heroImages.forEach(src => new Image().src = src);
+
+    // Create slides
+    const slides = heroImages.map((src, i) => {
+      const div = document.createElement('div');
+      div.classList.add('hero-slide');
+      div.style.backgroundImage = `url('${src}')`;
+      if (i === 0) div.style.opacity = 1;
+      slidesContainer.appendChild(div);
+      return div;
+    });
+
+    // Create dots
+    const dots = heroImages.map((_, i) => {
+      const dot = document.createElement('div');
+      dot.classList.add('hero-dot');
+      if (i === 0) dot.classList.add('active');
+      dot.addEventListener('click', () => showSlide(i));
+      dotsContainer.appendChild(dot);
+      return dot;
+    });
+
+    // Show slide
+    function showSlide(index) {
+      if (index === current) return;
+      slides[current].style.opacity = 0;
+      slides[index].style.opacity = 1;
+      dots[current].classList.remove('active');
+      dots[index].classList.add('active');
+      current = index;
+    }
+
+    // Auto slide
+    setInterval(() => showSlide((current + 1) % slides.length), interval);
+  </script>
+
+</body>
+</html>
